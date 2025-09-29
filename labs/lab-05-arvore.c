@@ -161,36 +161,36 @@ Vertice *buscar_valor(Arvore* arvore, int valor){
 
 
 int main(void) {
-	int dados[] = {5, 3, 8, 2, 4, 7, 9, 1, 6, 10};
+	int dados[] = {5, 3, 7, 1, 8, 4, 6, 2, 9};
   	Arvore *arvore = cria_arvore();
   	
-	for(int i = 0; i < 10; i++){
+	for(int i = 0; i < 9; i++){
 		inserir(arvore, dados[i]);
-		printf("Inseriu %d mostra em ordem -> ", dados[i]);
-		em_ordem(arvore->raiz);
-		printf("\n");
+		// printf("Inseriu %d mostra em ordem -> ", dados[i]);
+		// em_ordem(arvore->raiz);
+		// printf("\n");
 		printf("Inseriu %d mostra em pré-ordem -> ", dados[i]);
 		pre_ordem(arvore->raiz);
 		printf("\n");
-		printf("Inseriu %d mostra em pós-ordem -> ", dados[i]);
-		pos_ordem(arvore->raiz);
-		printf("\n");
+		// printf("Inseriu %d mostra em pós-ordem -> ", dados[i]);
+		// pos_ordem(arvore->raiz);
+		// printf("\n");
 	}
 
-	for(int i = 0; i < 10; i++){
+	for(int i = 0; i < 9; i++){
 		Vertice *vertice = buscar_valor(arvore, dados[i]);
 		if(vertice != NULL){
 			remover_vertice(arvore, vertice);
 		}
-		printf("Removeu %d mostra em ordem -> ", dados[i]);
-		em_ordem(arvore->raiz);
-		printf("\n");
+		// printf("Removeu %d mostra em ordem -> ", dados[i]);
+		// em_ordem(arvore->raiz);
+		// printf("\n");
 		printf("Removeu %d mostra em pré-ordem -> ", dados[i]);
 		pre_ordem(arvore->raiz);
 		printf("\n");
-		printf("Removeu %d mostra em pós-ordem -> ", dados[i]);
-		pos_ordem(arvore->raiz);
-		printf("\n");
+		// printf("Removeu %d mostra em pós-ordem -> ", dados[i]);
+		// pos_ordem(arvore->raiz);
+		// printf("\n");
 	}
 
 	free(arvore);
